@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+    
+    <div class="panel">
+ 
+    <div class="top-row">
+      <input
+        type="number"
+        id="textInput"
+        class="num-input"
+        placeholder="Son kiriting..."
+      />
+      <button class="send-btn" id="sendBtn">Send</button>
+    </div>
+ 
+  
+    <div class="counter-box">
+      <button class="ctrl-btn" id="minusBtn" aria-label="Kamaytirish">−</button>
+      <span class="counter-num" id="counterNum">13</span>
+      <button class="ctrl-btn" id="plusBtn" aria-label="Ko'paytirish">+</button>
+    </div>
+ 
+  
+    <div class="color-row">
+      <span class="color-label">Select color</span>
+      <div class="swatch-wrap">
+        <div class="color-swatch" id="mainSwatch" title="Rang tanlash"></div>
+        <div class="color-picker-popup" id="pickerPopup"></div>
+      </div>
+    </div>
+ 
+  </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
